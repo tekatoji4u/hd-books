@@ -1,0 +1,1 @@
+{"name":"hd-books","private":true,"type":"module","dependencies":{"@vercel/blob":"^2.3.0","cheerio":"1.1.2"}}
