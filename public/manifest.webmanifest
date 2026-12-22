@@ -1,0 +1,4 @@
+{
+ "name":"HD Books","short_name":"HD Books","lang":"vi","id":"/","start_url":"/","scope":"/","display":"standalone","background_color":"#edf3f2","theme_color":"#064c40",
+ "icons":[{"src":"/icon-192.png","type":"image/png","sizes":"192x192"},{"src":"/icon-512.png","type":"image/png","sizes":"512x512"}]
+}

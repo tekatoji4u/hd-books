@@ -1,0 +1,55 @@
+body{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+strong img,.appLogo{border-radius:26%;box-shadow:0 4px 10px #00281c26}
+.appLogo{display:block;margin:0 auto 16px}
+#appearance{display:flex;align-items:center;gap:7px}
+#appearance svg{width:18px;height:18px}
+header{gap:14px}
+header .tools{display:flex;gap:12px}
+dialog{max-height:86dvh;overflow:auto}
+dialog a{overflow-wrap:anywhere}
+#toast{bottom:calc(18px + env(safe-area-inset-bottom))}
+.soft{--paper:#edf3f2;--raise:6px 7px 15px #93afa94d,-6px -6px 14px #ffffffed;--up:3px 4px 7px #9eb7b45c,-3px -3px 6px #fff;--in:inset 3px 4px 7px #b0c5c455,inset -4px -4px 7px #fff;background:var(--paper);color:#133e36;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.soft strong{letter-spacing:-.7px;font-size:29px}
+.soft header{padding:26px 0}
+.soft nav{border-radius:20px;padding:6px;box-shadow:var(--in);gap:4px}
+.soft button,.soft a{background:var(--paper);border-radius:14px;box-shadow:var(--up);transition:transform .16s,box-shadow .16s}
+.soft nav button{box-shadow:none;background:transparent;color:#445f5a}
+.soft nav .on,.soft .dark,.soft #unlock button{background:linear-gradient(140deg,#146659,#024437);box-shadow:0 4px 9px #0b423835,inset 1px 1px 2px #70b9a966;color:white}
+.soft button:active,.soft a:active{transform:translateY(1px);box-shadow:inset 1px 2px 5px #0b423831}
+.soft section{border-radius:30px;background:radial-gradient(ellipse at 80% 0%,#1a7462,transparent 64%),linear-gradient(115deg,#063e35,#075649);box-shadow:var(--raise),inset 0 1px 2px #ffffff47;padding:38px 44px}
+.soft section>svg{filter:drop-shadow(0 8px 10px #001b143b)}
+.soft section small{font-weight:650;letter-spacing:1.6px;color:#ffdc97}
+.soft h1{letter-spacing:-1px}
+.soft #search{border-radius:20px;box-shadow:inset 0 2px 5px #09352e33,0 5px 14px #042e2852;background:#f7faf8}
+.soft #search input{box-shadow:none;background:transparent}
+.soft #search button,.soft #sources .on{background:linear-gradient(#ffe2a1,#f5ca72);box-shadow:0 3px 7px #082a2340,inset 1px 1px 2px #fff6d0;color:#403416}
+.soft #sources button:not(.on){background:#ffffff17;color:white;box-shadow:inset 0 0 0 1px #ffffff4a}
+.soft main>.spread{margin:34px 0 12px}
+.soft #empty{margin:0 0 22px;color:#4c6862;font-size:15px}
+.soft #grid{gap:24px}
+.soft article,.soft dialog{border:1px solid #ffffffbf;border-radius:24px;background:var(--paper);box-shadow:var(--raise)}
+.soft article{padding:12px}
+.soft article>div+div{padding:14px 5px 6px}
+.soft article small{font-weight:650;font-size:12px;letter-spacing:.8px;color:#45645e}
+.soft article p{margin:0 0 12px}
+.soft .art{border-radius:16px;box-shadow:inset 3px 4px 8px #32534b21,inset -4px -4px 7px #ffffff80;background:linear-gradient(145deg,#ffffff55,transparent),var(--bg)}
+.soft .cover{transform:rotate(-4deg);transition:transform .25s;box-shadow:inset 4px 0 #0002,inset 6px 0 #fff2,4px 5px 0 -2px #fff5db,6px 8px 0 -3px var(--c),7px 13px 14px #132d2738}
+@media(hover:hover){.soft article:hover .cover{transform:translateY(-4px) rotate(0)}}
+.soft dialog{padding:26px;box-shadow:0 24px 80px #1239314d}
+.soft dialog::backdrop{background:#153d3580;backdrop-filter:blur(5px)}
+.soft dialog input,.soft textarea{background:var(--paper);box-shadow:var(--in);border:0;padding:16px}
+.soft #unlock{background:none;padding:0;display:grid;gap:18px}
+.soft #unlock button{min-height:48px}
+.soft footer{border-color:#d4e1dd}
+@media(max-width:920px){header nav{order:3;width:100%}nav button{flex:1}.soft section>div{max-width:67%}.soft #grid{gap:16px}}
+@media(max-width:720px){
+header .tools{gap:9px}.soft strong,strong{font-size:23px;gap:8px}strong img{width:39px;height:39px}#appearance span{display:none}
+.soft header,header{padding:18px 0;gap:16px}.soft section{padding:24px 16px;border-radius:23px}.soft section>div{max-width:none}
+.soft section small{font-size:11px}.soft h1{margin:9px 0 18px}.soft #search input{padding:10px 5px}
+.soft #grid{gap:14px}.soft article{padding:8px;border-radius:19px}.soft article>div+div{padding:11px 3px 5px}
+.soft .art{height:clamp(150px,43vw,190px);border-radius:13px}.soft .cover{width:99px;height:139px;font-size:14px}.soft .cover svg{width:51px}
+.soft article small{font-size:11px}.soft .actions{gap:9px}.soft .actions>*{padding:10px 5px;min-height:42px}.soft .actions .dark{flex-basis:100%}
+.soft dialog{padding:19px}.soft footer{gap:15px}.soft #empty{font-size:14px}.soft main>.spread{margin-top:24px}
+}
+@media(max-width:370px){.soft strong,strong{font-size:20px}.soft header,header{gap:7px 3px}nav button{padding:10px 4px}.soft .cover{width:88px;height:128px}#add{padding:10px 6px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
